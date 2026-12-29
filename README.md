@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة litecli للغة APL
 
 مكتبة litecli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `litecli`.
